@@ -106,7 +106,7 @@ FFmpeg をインストールし、システムの PATH に追加してくださ�
 
 将来的に追加を検討している機能：
 
-* 読み方の上書き辞書
+* 読み方の上書き辞書 - 出来ました！
 * シンプルな GUI
 * 字幕プレビュー
 * バッチ処理の改善
@@ -255,7 +255,7 @@ Rendered as Japanese text with furigana displayed above the kanji.
 
 Potential future features:
 
-* Reading override dictionary
+* Reading override dictionary - DONE!
 * Simple GUI
 * Subtitle preview window
 * Batch processing improvements
